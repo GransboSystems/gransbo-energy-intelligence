@@ -1,0 +1,113 @@
+{
+  "service": "Gransbo Energy Intelligence",
+  "catalog_version": "1.0",
+  "api_origin": "https://broom-last-evergreen.ngrok-free.dev",
+  "live_catalog": "/v1/pilot/catalog",
+  "products": [
+    {
+      "id": "belgium_balancing_bid_prices",
+      "name": "Belgian balancing bid price snapshot",
+      "data_type": "available balancing energy bid prices",
+      "area": "BE",
+      "resolution": "PT15M",
+      "unit": "EUR/MWh",
+      "source": {
+        "dataset": "ods155",
+        "attribution": "Elia Transmission Belgium SA",
+        "url": "https://opendata.elia.be/explore/dataset/ods155/",
+        "license": "CC-BY-4.0",
+        "license_url": "https://opendata.elia.be/pages/licence/"
+      },
+      "path": "/v1/pilot/data/belgium_balancing_bid_prices",
+      "method": "GET",
+      "price": {
+        "status": "free",
+        "base_units": "0"
+      }
+    },
+    {
+      "id": "germany_observed_grid_load",
+      "name": "Germany observed grid load",
+      "data_type": "reported electricity consumption (grid load)",
+      "area": "DE",
+      "resolution": "PT15M",
+      "unit": "MWh",
+      "source": {
+        "dataset": "Actual electricity consumption – Total (grid load)",
+        "attribution": "Bundesnetzagentur | SMARD.de",
+        "url": "https://www.smard.de/home/downloadcenter/download-marktdaten",
+        "license": "CC-BY-4.0",
+        "license_url": "https://www.smard.de/en/datennutzung"
+      },
+      "path": "/v1/pilot/data/germany_observed_grid_load",
+      "method": "GET",
+      "price": {
+        "status": "free",
+        "base_units": "0"
+      }
+    },
+    {
+      "id": "swedish_power_flows",
+      "name": "Swedish Power Flows",
+      "data_type": "measured physical power flow",
+      "area": "SE1–SE4 and connected bidding zones",
+      "resolution": "PT15M",
+      "unit": "MW",
+      "source": {
+        "dataset": "net_cross_border_physical_flows",
+        "attribution": "Svenska kraftnät",
+        "url": "https://data.svk.se/dataset/net_cross_border_physical_flows",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "path": "/v1/pilot/data/swedish_power_flows",
+      "method": "GET",
+      "price": {
+        "status": "free",
+        "base_units": "0"
+      }
+    },
+    {
+      "id": "danish_wind_power",
+      "name": "Danish Wind Power",
+      "data_type": "reported wind generation",
+      "area": "DK1 and DK2",
+      "resolution": "PT5M",
+      "unit": "MW",
+      "source": {
+        "dataset": "ElectricityProdex5MinRealtime",
+        "attribution": "Energinet (www.energidataservice.dk)",
+        "url": "https://www.energidataservice.dk/tso-electricity/ElectricityProdex5MinRealtime",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "path": "/v1/pilot/data/danish_wind_power",
+      "method": "GET",
+      "price": {
+        "status": "free",
+        "base_units": "0"
+      }
+    },
+    {
+      "id": "norwegian_regional_consumption",
+      "name": "Norwegian Regional Consumption",
+      "data_type": "reported hourly electricity consumption by bidding zone and customer group",
+      "area": "NO1–NO5",
+      "resolution": "PT1H",
+      "unit": "kWh",
+      "source": {
+        "dataset": "CONSUMPTION_PER_GROUP_MBA_HOUR",
+        "attribution": "Elhub",
+        "url": "https://api.elhub.no/energy-data-api/price-areas",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "path": "/v1/pilot/data/norwegian_regional_consumption",
+      "method": "GET",
+      "price": {
+        "status": "free",
+        "base_units": "0"
+      }
+    }
+  ]
+}

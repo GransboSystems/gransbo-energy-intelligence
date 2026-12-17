@@ -1,0 +1,164 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Gransbo Energy Intelligence",
+    "version": "1.0"
+  },
+  "servers": [
+    {
+      "url": "https://broom-last-evergreen.ngrok-free.dev"
+    }
+  ],
+  "paths": {
+    "/v1/demo/energy/spot": {
+      "get": {
+        "summary": "Spot Demo",
+        "operationId": "spot_demo_v1_demo_energy_spot_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "title": "Response Spot Demo V1 Demo Energy Spot Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/pilot/catalog": {
+      "get": {
+        "summary": "Catalog",
+        "operationId": "catalog_v1_pilot_catalog_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/pilot/data/belgium_balancing_bid_prices": {
+      "get": {
+        "summary": "Belgian balancing bid price snapshot",
+        "description": "available balancing energy bid prices",
+        "operationId": "belgium_balancing_bid_prices",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded; respect Retry-After"
+          },
+          "503": {
+            "description": "Upstream observation unavailable; respect Retry-After"
+          }
+        }
+      }
+    },
+    "/v1/pilot/data/danish_wind_power": {
+      "get": {
+        "summary": "Danish Wind Power",
+        "description": "reported wind generation. UTC; reported onshore and offshore average power by bidding zone; incomplete observations excluded.",
+        "operationId": "danish_wind_power",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded; respect Retry-After"
+          },
+          "503": {
+            "description": "Upstream observation unavailable; respect Retry-After"
+          }
+        }
+      }
+    },
+    "/v1/pilot/data/germany_observed_grid_load": {
+      "get": {
+        "summary": "Germany observed grid load",
+        "description": "reported electricity consumption (grid load)",
+        "operationId": "germany_observed_grid_load",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded; respect Retry-After"
+          },
+          "503": {
+            "description": "Upstream observation unavailable; respect Retry-After"
+          }
+        }
+      }
+    },
+    "/v1/pilot/data/norwegian_regional_consumption": {
+      "get": {
+        "summary": "Norwegian Regional Consumption",
+        "description": "reported hourly electricity consumption by bidding zone and customer group. UTC-normalized; five published customer groups across five bidding zones. Values may be revised.",
+        "operationId": "norwegian_regional_consumption",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded; respect Retry-After"
+          },
+          "503": {
+            "description": "Upstream observation unavailable; respect Retry-After"
+          }
+        }
+      }
+    },
+    "/v1/pilot/data/swedish_power_flows": {
+      "get": {
+        "summary": "Swedish Power Flows",
+        "description": "measured physical power flow. UTC; signed MW relative to alphabetical zone pair: positive follows the arrow. Only reported links; missing links may mean zero flow or missing telemetry. Totals and full coverage are unavailable.",
+        "operationId": "swedish_power_flows",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded; respect Retry-After"
+          },
+          "503": {
+            "description": "Upstream observation unavailable; respect Retry-After"
+          }
+        }
+      }
+    }
+  }
+}
